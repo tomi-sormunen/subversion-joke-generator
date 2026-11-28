@@ -1,0 +1,41 @@
+# Settings for each generation run.
+
+model = "claude-opus-5-5"
+effort = "high"
+
+# Mix of posts per batch: news-based posts plus free-form ones.
+news_posts = 2
+freeform_posts = 1
+
+# Only consider articles published within this window.
+max_article_age_hours = 96
+# Max articles taken from each feed (keeps the prompt small).
+articles_per_feed = 15
+# Stories used in this many previous batches are excluded.
+dedupe_last_batches = 8
+
+# RSS feeds to scan. Mix of hard news and weirder/lighter sections gives
+# the model more comedic surface area.
+[[feeds]]
+name = "BBC World"
+url = "https://feeds.bbci.co.uk/news/world/rss.xml"
+
+[[feeds]]
+name = "BBC Science & Environment"
+url = "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
+
+[[feeds]]
+name = "BBC Technology"
+url = "https://feeds.bbci.co.uk/news/technology/rss.xml"
+
+[[feeds]]
+name = "The Guardian World"
+url = "https://www.theguardian.com/world/rss"
+
+[[feeds]]
+name = "The Guardian Business"
+url = "https://www.theguardian.com/uk/business/rss"
+
+[[feeds]]
+name = "NPR News"
+url = "https://feeds.npr.org/1001/rss.xml"

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Subversion Joke Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Subversion Joke Generator</h1>
+    <p class="tagline">Fresh twists on the news, twice a week.</p>
+    <label class="picker">
+      Batch
+      <select id="batch-select"></select>
+    </label>
+  </header>
+  <main>
+    <p id="meta" class="meta"></p>
+    <section id="posts"></section>
+  </main>
+  <template id="post-template">
+    <article class="post">
+      <div class="post-head">
+        <span class="kind"></span>
+        <span class="length"></span>
+      </div>
+      <p class="text"></p>
+      <p class="angle"></p>
+      <p class="source"></p>
+      <div class="actions">
+        <button type="button" class="copy">Copy</button>
+        <a class="share" target="_blank" rel="noopener">Post on X</a>
+      </div>
+    </article>
+  </template>
+  <script src="app.js"></script>
+</body>
+</html>
