@@ -27,6 +27,7 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 
 body {
   margin: 0;
@@ -89,3 +90,47 @@ select {
 }
 .copy { background: transparent; color: var(--text); }
 .share { background: var(--accent); color: var(--accent-text); }
+
+.title-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.link-button {
+  font: inherit; font-size: 0.85rem; color: var(--muted);
+  background: none; border: none; padding: 0; cursor: pointer; text-decoration: underline;
+}
+
+.status {
+  background: var(--card); border: 1px solid var(--over); color: var(--over);
+  border-radius: 8px; padding: 8px 12px; font-size: 0.9rem;
+}
+
+.editor-note { color: var(--muted); font-size: 0.85rem; margin: 0 0 6px; }
+
+.actions { flex-wrap: wrap; align-items: center; }
+.rating { display: flex; gap: 4px; margin-left: auto; }
+.actions .rate {
+  background: transparent; border-color: var(--border); padding: 6px 10px; filter: grayscale(1); opacity: 0.6;
+}
+.actions .rate.active { border-color: var(--accent); filter: none; opacity: 1; }
+
+details { margin: 8px 0 32px; }
+summary { cursor: pointer; color: var(--muted); margin-bottom: 12px; }
+#runners-up .post { opacity: 0.85; }
+
+dialog {
+  max-width: min(480px, calc(100vw - 32px));
+  background: var(--card); color: var(--text);
+  border: 1px solid var(--border); border-radius: 12px; padding: 20px;
+}
+dialog::backdrop { background: rgb(0 0 0 / 0.4); }
+dialog h2 { margin-top: 0; font-size: 1.2rem; }
+dialog a { color: inherit; }
+dialog .hint { color: var(--muted); font-size: 0.85rem; }
+dialog input {
+  width: 100%; font: inherit; padding: 8px; border-radius: 6px;
+  border: 1px solid var(--border); background: var(--bg); color: var(--text);
+}
+.dialog-actions { display: flex; gap: 8px; justify-content: flex-end; margin-top: 16px; flex-wrap: wrap; }
+.dialog-actions button {
+  font: inherit; font-size: 0.9rem; padding: 6px 14px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--border); background: transparent; color: var(--text);
+}
+.dialog-actions .primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }

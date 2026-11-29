@@ -3,9 +3,16 @@
 model = "claude-opus-5-5"
 effort = "high"
 
-# Mix of posts per batch: news-based posts plus free-form ones.
+# Candidates drafted per run. An editor pass ranks them all and picks the
+# best news_posts + freeform_posts; the rest show as runners-up on the site.
+candidate_news_posts = 4
+candidate_freeform_posts = 2
 news_posts = 2
 freeform_posts = 1
+
+# How many of your most recent likes (and, separately, dislikes) from the
+# site are shown to the writer and editor as taste examples.
+feedback_examples = 8
 
 # Only consider articles published within this window.
 max_article_age_hours = 96
