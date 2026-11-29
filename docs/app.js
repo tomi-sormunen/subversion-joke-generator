@@ -1,15 +1,93 @@
 const MAX_LENGTH = 280;
+const REPO = "tomi-sormunen/subversion-joke-generator";
+const FEEDBACK_URL = `https://api.github.com/repos/${REPO}/contents/docs/data/feedback.json`;
+const TOKEN_KEY = "github-token";
 
 const select = document.getElementById("batch-select");
 const postsEl = document.getElementById("posts");
+const runnersUpEl = document.getElementById("runners-up");
+const runnersUpPostsEl = document.getElementById("runners-up-posts");
 const metaEl = document.getElementById("meta");
+const statusEl = document.getElementById("status");
 const template = document.getElementById("post-template");
+const settings = document.getElementById("settings");
+const tokenInput = document.getElementById("token-input");
 
-async function getJSON(path) {
-  const res = await fetch(path, { cache: "no-cache" });
-  if (!res.ok) throw new Error(`${path}: ${res.status}`);
-  return res.json();
+// ---------- token (per-browser convenience, so storage errors are tolerated) ----------
+
+function readToken() {
+  try { return localStorage.getItem(TOKEN_KEY); } catch { return null; }
 }
+
+function writeToken(value) {
+  try {
+    if (value) localStorage.setItem(TOKEN_KEY, value);
+    else localStorage.removeItem(TOKEN_KEY);
+  } catch {
+    showStatus("This browser blocks local storage, so the token can't be saved.");
+  }
+}
+
+function showStatus(message) {
+  statusEl.textContent = message;
+  statusEl.hidden = !message;
+}
+
+// ---------- feedback store: docs/data/feedback.json via the GitHub contents API ----------
+
+let feedback = null; // { ratings: {key: "up"|"down"}, sha } when a token is set
+let writeQueue = Promise.resolve();
+
+function githubHeaders(token) {
+  return {
+    Authorization: `Bearer ${token}`,
+    Accept: "application/vnd.github+json",
+    "X-GitHub-Api-Version": "2022-11-28",
+  };
+}
+
+function decodeBase64(b64) {
+  const bytes = Uint8Array.from(atob(b64.replace(/\n/g, "")), (c) => c.charCodeAt(0));
+  return new TextDecoder().decode(bytes);
+}
+
+function encodeBase64(text) {
+  return btoa(String.fromCharCode(...new TextEncoder().encode(text)));
+}
+
+async function loadFeedback() {
+  const token = readToken();
+  if (!token) { feedback = null; return; }
+  const res = await fetch(`${FEEDBACK_URL}?ref=main`, { headers: githubHeaders(token), cache: "no-store" });
+  if (!res.ok) throw new Error(`Loading ratings failed (${res.status}). Check the token in Rating setup.`);
+  const file = await res.json();
+  feedback = { ratings: JSON.parse(decodeBase64(file.content)), sha: file.sha };
+}
+
+function saveRating(key, value) {
+  // Serialize writes: each commit needs the sha returned by the previous one.
+  writeQueue = writeQueue.then(async () => {
+    const ratings = { ...feedback.ratings };
+    if (value) ratings[key] = value;
+    else delete ratings[key];
+    const sorted = Object.fromEntries(Object.entries(ratings).sort());
+    const res = await fetch(FEEDBACK_URL, {
+      method: "PUT",
+      headers: githubHeaders(readToken()),
+      body: JSON.stringify({
+        message: `Rate ${key}: ${value ?? "cleared"}`,
+        content: encodeBase64(JSON.stringify(sorted, null, 2) + "\n"),
+        sha: feedback.sha,
+        branch: "main",
+      }),
+    });
+    if (!res.ok) throw new Error(`Saving rating failed (${res.status}). Reload and try again.`);
+    feedback = { ratings: sorted, sha: (await res.json()).content.sha };
+  });
+  return writeQueue;
+}
+
+// ---------- rendering ----------
 
 function formatDate(iso) {
   return new Date(iso).toLocaleString(undefined, {
@@ -18,7 +96,13 @@ function formatDate(iso) {
   });
 }
 
-function renderPost(post) {
+function paintRating(container, value) {
+  for (const button of container.querySelectorAll(".rate")) {
+    button.classList.toggle("active", button.dataset.value === value);
+  }
+}
+
+function renderPost(post, key) {
   const node = template.content.cloneNode(true);
   const kind = node.querySelector(".kind");
   kind.textContent = post.kind === "news" ? "News" : "Free-form";
@@ -30,6 +114,7 @@ function renderPost(post) {
 
   node.querySelector(".text").textContent = post.text;
   node.querySelector(".angle").textContent = post.angle;
+  node.querySelector(".editor-note").textContent = `Editor: ${post.editor_note}`;
 
   const source = node.querySelector(".source");
   if (post.article) {
@@ -52,17 +137,71 @@ function renderPost(post) {
 
   node.querySelector(".share").href =
     `https://x.com/intent/tweet?text=${encodeURIComponent(post.text)}`;
+
+  const rating = node.querySelector(".rating");
+  if (feedback) {
+    rating.hidden = false;
+    paintRating(rating, feedback.ratings[key]);
+    for (const button of rating.querySelectorAll(".rate")) {
+      button.addEventListener("click", async () => {
+        const value = feedback.ratings[key] === button.dataset.value ? null : button.dataset.value;
+        paintRating(rating, value);
+        try {
+          await saveRating(key, value);
+          showStatus("");
+        } catch (err) {
+          paintRating(rating, feedback.ratings[key]);
+          showStatus(err.message);
+        }
+      });
+    }
+  }
   return node;
 }
 
 async function showBatch(id) {
-  const batch = await getJSON(`data/batches/${id}.json`);
+  const res = await fetch(`data/batches/${id}.json`, { cache: "no-cache" });
+  if (!res.ok) throw new Error(`Batch ${id}: ${res.status}`);
+  const batch = await res.json();
   metaEl.textContent = `Generated ${formatDate(batch.generated_at)} · ${batch.model}`;
-  postsEl.replaceChildren(...batch.posts.map(renderPost));
+
+  const rendered = batch.posts.map((post, i) => ({ post, node: renderPost(post, `${id}/${i}`) }));
+  postsEl.replaceChildren(...rendered.filter((r) => r.post.picked).map((r) => r.node));
+  const rest = rendered.filter((r) => !r.post.picked).map((r) => r.node);
+  runnersUpPostsEl.replaceChildren(...rest);
+  runnersUpEl.querySelector("summary").textContent = `Runners-up (${rest.length})`;
+  runnersUpEl.hidden = rest.length === 0;
 }
 
+// ---------- settings dialog ----------
+
+document.getElementById("settings-open").addEventListener("click", () => {
+  tokenInput.value = readToken() ?? "";
+  settings.showModal();
+});
+
+async function applyToken(value) {
+  writeToken(value);
+  settings.close();
+  try {
+    await loadFeedback();
+    showStatus("");
+  } catch (err) {
+    feedback = null;
+    showStatus(err.message);
+  }
+  if (select.value) await showBatch(select.value);
+}
+
+document.getElementById("token-save").addEventListener("click", () => applyToken(tokenInput.value.trim()));
+document.getElementById("token-clear").addEventListener("click", () => applyToken(null));
+
+// ---------- startup ----------
+
 async function init() {
-  const index = await getJSON("data/index.json");
+  const res = await fetch("data/index.json", { cache: "no-cache" });
+  if (!res.ok) throw new Error(`index.json: ${res.status}`);
+  const index = await res.json();
   if (index.length === 0) {
     metaEl.textContent = "No batches yet. Run the workflow to generate the first one.";
     return;
@@ -79,6 +218,13 @@ async function init() {
     history.replaceState(null, "", `?batch=${select.value}`);
     showBatch(select.value);
   });
+
+  try {
+    await loadFeedback();
+  } catch (err) {
+    feedback = null;
+    showStatus(err.message);
+  }
   await showBatch(select.value);
 }
 

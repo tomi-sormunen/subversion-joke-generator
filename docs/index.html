@@ -8,7 +8,10 @@
 </head>
 <body>
   <header>
-    <h1>Subversion Joke Generator</h1>
+    <div class="title-row">
+      <h1>Subversion Joke Generator</h1>
+      <button type="button" id="settings-open" class="link-button">Rating setup</button>
+    </div>
     <p class="tagline">Fresh twists on the news, twice a week.</p>
     <label class="picker">
       Batch
@@ -17,8 +20,33 @@
   </header>
   <main>
     <p id="meta" class="meta"></p>
+    <p id="status" class="status" hidden></p>
     <section id="posts"></section>
+    <details id="runners-up" hidden>
+      <summary></summary>
+      <section id="runners-up-posts"></section>
+    </details>
   </main>
+
+  <dialog id="settings">
+    <form method="dialog">
+      <h2>Rating setup</h2>
+      <p>Ratings are saved to <code>docs/data/feedback.json</code> in the repo, and the next run learns your taste from them. To save them, this browser needs a GitHub token:</p>
+      <ol>
+        <li>Create a <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">fine-grained token</a>.</li>
+        <li>Repository access: <strong>only this repository</strong>.</li>
+        <li>Permissions: <strong>Contents → Read and write</strong>.</li>
+      </ol>
+      <p class="hint">The token is kept only in this browser's local storage.</p>
+      <input id="token-input" type="password" placeholder="github_pat_…" autocomplete="off">
+      <div class="dialog-actions">
+        <button type="button" id="token-clear">Remove token</button>
+        <button type="button" id="token-save" class="primary">Save</button>
+        <button value="close">Close</button>
+      </div>
+    </form>
+  </dialog>
+
   <template id="post-template">
     <article class="post">
       <div class="post-head">
@@ -27,10 +55,15 @@
       </div>
       <p class="text"></p>
       <p class="angle"></p>
+      <p class="editor-note"></p>
       <p class="source"></p>
       <div class="actions">
         <button type="button" class="copy">Copy</button>
         <a class="share" target="_blank" rel="noopener">Post on X</a>
+        <span class="rating" hidden>
+          <button type="button" class="rate" data-value="up" aria-label="Like">👍</button>
+          <button type="button" class="rate" data-value="down" aria-label="Dislike">👎</button>
+        </span>
       </div>
     </article>
   </template>
