@@ -1,0 +1,51 @@
+{
+  "id": "2026-11-30-2150",
+  "type": "oneoff",
+  "request": "https://sports.ndtv.com/us/us-streamers/gta-6-faces-backlash-from-male-gamers-over-its-storyline-that-asks-players-to-respect-women-12371778",
+  "generated_at": "2026-11-30T21:50:57+00:00",
+  "model": "claude-opus-5-5",
+  "posts": [
+    {
+      "kind": "news",
+      "text": "Five stars. Forty squad cars and two helicopters behind me. I've never felt calmer. I kick in the door of our apartment to hide. Lucia looks up from the couch and asks if I remembered the oat milk. A sixth star appears.",
+      "length": 219,
+      "angle": "Hardened criminal bravado undercut by the domestic mission; the game's wanted system treats the forgotten errand as the real crime, mocking gamers who'd rather murder than do chores.",
+      "picked": true,
+      "editor_note": "Tightest build: five stars, total calm, then oat milk triggers a sixth star. The domestic lapse outranks forty squad cars, which is surprising yet instantly logical. The punchline is the final beat, and the deadpan escalation matches the sword and goose likes.",
+      "article": {
+        "title": "Some Gamers Are Pissed That 'GTA VI' Makes Them Be Nice to Their Girlfriend",
+        "link": "https://www.rollingstone.com/culture/culture-news/gta-vi-girlfriend-wife-nice-gamers-chuds-1235661480/",
+        "source": "Rolling Stone",
+        "published": ""
+      }
+    },
+    {
+      "kind": "news",
+      "text": "Today in GTA VI I've robbed two banks and killed 300 cops. Then the game tells me to carry Lucia's groceries upstairs. Sighing, I do it. Behind me, my wife quietly sets down the four bags she has been holding in the doorway since March.",
+      "length": 236,
+      "angle": "Gamer narrator does the chore for a fictional girlfriend; the twist borrows from coverage that partners pay Lucia more attention than real partners, landing the joke on the narrator.",
+      "picked": false,
+      "editor_note": "Strong absurd-literal reveal: the wife has been holding the bags since March, which reframes the whole gaming session and punches at the narrator. 'Sighing, I do it' is slight filler, and the punchline runs a little long, so it ranks just below 2.",
+      "article": {
+        "title": "Some Gamers Are Pissed That 'GTA VI' Makes Them Be Nice to Their Girlfriend",
+        "link": "https://www.rollingstone.com/culture/culture-news/gta-vi-girlfriend-wife-nice-gamers-chuds-1235661480/",
+        "source": "Rolling Stone",
+        "published": ""
+      }
+    },
+    {
+      "kind": "news",
+      "text": "Six hours into GTA VI, I tell my 2 million viewers Lucia's flaws: impulsive, jealous, doesn't know her place. Onscreen, Lucia pauses the game herself and begins listing mine. It takes four hours. Nobody in chat leaves.",
+      "length": 218,
+      "angle": "Aimed at the Asmongold-style streamer critique; the character turns the tables in a literal, surreal way, and the audience quietly sides with her.",
+      "picked": false,
+      "editor_note": "Good target, mocking the misogynist streamer, and the four-hour list is a fun inversion. But a game character pausing herself is a less clean twist. 'Nobody in chat leaves' is a softer, more diffuse final beat than the others.",
+      "article": {
+        "title": "Some Gamers Are Pissed That 'GTA VI' Makes Them Be Nice to Their Girlfriend",
+        "link": "https://www.rollingstone.com/culture/culture-news/gta-vi-girlfriend-wife-nice-gamers-chuds-1235661480/",
+        "source": "Rolling Stone",
+        "published": ""
+      }
+    }
+  ]
+}
