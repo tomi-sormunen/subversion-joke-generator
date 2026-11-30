@@ -10,6 +10,10 @@ candidate_freeform_posts = 2
 news_posts = 2
 freeform_posts = 1
 
+# One-off requests from the site: takes written on the story; the editor's
+# top pick is shown first, the rest as runners-up.
+oneoff_candidates = 3
+
 # How many of your most recent likes (and, separately, dislikes) from the
 # site are shown to the writer and editor as taste examples.
 feedback_examples = 8

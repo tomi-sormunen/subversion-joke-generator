@@ -1,11 +1,13 @@
 [
   {
     "id": "2026-11-30-1927",
+    "type": "scheduled",
     "generated_at": "2026-11-30T19:27:05+00:00",
     "count": 6
   },
   {
     "id": "2026-11-29-2210",
+    "type": "scheduled",
     "generated_at": "2026-11-29T22:10:19+00:00",
     "count": 6
   }

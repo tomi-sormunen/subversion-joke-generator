@@ -1,0 +1,41 @@
+name: One-off joke
+
+on:
+  workflow_dispatch:
+    inputs:
+      request:
+        description: "A news topic, or an article URL"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+# Shared with the scheduled run so their commits never race.
+concurrency:
+  group: generate
+  cancel-in-progress: false
+
+jobs:
+  oneoff:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      # The request is passed via env, never interpolated into the script.
+      - run: python -m jokegen.oneoff "$REQUEST"
+        env:
+          REQUEST: ${{ inputs.request }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: Commit batch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          git commit -m "Add one-off batch $(date -u +%Y-%m-%d)"
+          git pull --rebase
+          git push
