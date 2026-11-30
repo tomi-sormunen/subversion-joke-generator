@@ -18,7 +18,7 @@ class Article:
     summary: str
     link: str
     source: str
-    published: str  # ISO 8601 UTC
+    published: str  # ISO 8601 UTC from feeds; YYYY-MM-DD or "" from research
 
 
 def _clean(text: str) -> str:

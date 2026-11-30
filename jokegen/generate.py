@@ -85,6 +85,15 @@ class ShortenedPost(BaseModel):
     text: str
 
 
+class Draft(BaseModel):
+    text: str
+    angle: str
+
+
+class DraftSet(BaseModel):
+    posts: list[Draft]
+
+
 class RankedPost(BaseModel):
     index: int
     note: str  # one sentence on why it ranks here
@@ -189,6 +198,34 @@ def write_candidates(
     _validate(posts, articles, news, freeform)
     for p in posts:
         p.text = _shorten(client, model, effort, p.text)
+    return posts, served_by
+
+
+def write_oneoff(
+    client: anthropic.Anthropic,
+    model: str,
+    effort: str,
+    article: Article,
+    request: str,
+    count: int,
+    feedback: Feedback,
+) -> tuple[list[Post], str]:
+    """Several takes on one story, for a one-off request. Posts use article_index 0."""
+    prompt = (
+        f"{_feedback_block(feedback)}"
+        f"The editor asked for a joke about: {request}\n\n"
+        f"The story ({article.source}, {article.published or 'date unknown'}): {article.title}\n"
+        f"{article.summary}\n\n"
+        f"Write {count} different news-based posts about this story, each with a different "
+        f"setup and twist. Each post must be at most {TARGET_LENGTH} characters."
+    )
+    result, served_by = _call(client, model, effort, WRITER_PROMPT, prompt, DraftSet)
+    if len(result.posts) != count:
+        raise RuntimeError(f"Expected {count} posts, got {len(result.posts)}")
+    posts = [
+        Post(kind="news", article_index=0, text=_shorten(client, model, effort, d.text), angle=d.angle)
+        for d in result.posts
+    ]
     return posts, served_by
 
 

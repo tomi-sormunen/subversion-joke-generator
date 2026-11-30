@@ -7,37 +7,60 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <div class="title-row">
-      <h1>Subversion Joke Generator</h1>
-      <button type="button" id="settings-open" class="link-button">Rating setup</button>
+  <div class="layout">
+    <div class="content">
+      <header>
+        <div class="title-row">
+          <h1>Subversion Joke Generator</h1>
+          <button type="button" id="settings-open" class="link-button">⚙ Setup</button>
+        </div>
+        <p class="tagline">Fresh twists on the news, twice a week.</p>
+      </header>
+
+      <section class="request-panel">
+        <h2>Got a story in mind?</h2>
+        <form id="request-form">
+          <textarea id="request-input" rows="2" maxlength="1000" required
+            placeholder="Describe a news topic, or paste an article link"></textarea>
+          <div class="request-row">
+            <p id="request-status" class="request-status"></p>
+            <button type="submit" class="primary-button">Write jokes</button>
+          </div>
+        </form>
+      </section>
+
+      <main>
+        <label class="picker">
+          Batch
+          <select id="batch-select"></select>
+        </label>
+        <p id="meta" class="meta"></p>
+        <p id="status" class="status" hidden></p>
+        <section id="posts"></section>
+        <details id="runners-up" hidden>
+          <summary></summary>
+          <section id="runners-up-posts"></section>
+        </details>
+      </main>
     </div>
-    <p class="tagline">Fresh twists on the news, twice a week.</p>
-    <label class="picker">
-      Batch
-      <select id="batch-select"></select>
-    </label>
-  </header>
-  <main>
-    <p id="meta" class="meta"></p>
-    <p id="status" class="status" hidden></p>
-    <section id="posts"></section>
-    <details id="runners-up" hidden>
-      <summary></summary>
-      <section id="runners-up-posts"></section>
-    </details>
-  </main>
+
+    <aside class="archive">
+      <h2>Archive</h2>
+      <nav id="archive-tree"></nav>
+    </aside>
+  </div>
 
   <dialog id="settings">
     <form method="dialog">
-      <h2>Rating setup</h2>
-      <p>Ratings are saved to <code>docs/data/feedback.json</code> in the repo, and the next run learns your taste from them. To save them, this browser needs a GitHub token:</p>
+      <h2>Setup</h2>
+      <p id="settings-reason" class="settings-reason" hidden></p>
+      <p>Rating posts and requesting one-off jokes both go through GitHub, so this browser needs a token:</p>
       <ol>
         <li>Create a <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">fine-grained token</a>.</li>
         <li>Repository access: <strong>only this repository</strong>.</li>
-        <li>Permissions: <strong>Contents → Read and write</strong>.</li>
+        <li>Permissions: <strong>Contents → Read and write</strong> (ratings) and <strong>Actions → Read and write</strong> (one-off jokes).</li>
       </ol>
-      <p class="hint">The token is kept only in this browser's local storage.</p>
+      <p class="hint">Ratings are saved to <code>docs/data/feedback.json</code>, and the next run learns your taste from them. The token is kept only in this browser's local storage.</p>
       <input id="token-input" type="password" placeholder="github_pat_…" autocomplete="off">
       <div class="dialog-actions">
         <button type="button" id="token-clear">Remove token</button>
@@ -60,9 +83,9 @@
       <div class="actions">
         <button type="button" class="copy">Copy</button>
         <a class="share" target="_blank" rel="noopener">Post on X</a>
-        <span class="rating" hidden>
-          <button type="button" class="rate" data-value="up" aria-label="Like">👍</button>
-          <button type="button" class="rate" data-value="down" aria-label="Dislike">👎</button>
+        <span class="rating">
+          <button type="button" class="rate" data-value="up" aria-label="Like" title="Like">👍</button>
+          <button type="button" class="rate" data-value="down" aria-label="Dislike" title="Dislike">👎</button>
         </span>
       </div>
     </article>

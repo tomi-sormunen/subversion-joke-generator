@@ -1,5 +1,7 @@
 {
   "id": "2026-11-30-1927",
+  "type": "scheduled",
+  "request": null,
   "generated_at": "2026-11-30T19:27:05+00:00",
   "model": "claude-opus-5-5",
   "posts": [
