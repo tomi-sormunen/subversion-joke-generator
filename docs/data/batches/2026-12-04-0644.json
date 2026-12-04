@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-04-0644",
+  "type": "scheduled",
+  "request": null,
+  "generated_at": "2026-12-04T06:44:51+00:00",
+  "model": "claude-opus-5-5",
+  "posts": [
+    {
+      "kind": "news",
+      "text": "'WAS $8, NOW $5,' the sign says. I ask the manager when it was ever $8. He sighs, unlocks a door behind the deli and shows me a small dark room where one exhausted man has been buying it at $8 since 2019.",
+      "length": 204,
+      "angle": "Woolworths fake discounts: a literal-minded answer to 'when was it ever full price', with the supermarket keeping a man on hand so the 'was' price is technically real.",
+      "picked": true,
+      "editor_note": "Strongest literal-minded turn. It answers 'when was it ever $8' with an absurd hidden room, which echoes the liked pension-skeleton bureaucratic absurdity. It punches at the corporation and is instantly clear from the headline.",
+      "article": {
+        "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+        "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "2026-12-04T05:10:30Z"
+      }
+    },
+    {
+      "kind": "news",
+      "text": "After four years and $114 million, the wildlife crossing opens. Crowds gather to see the first animal use it. A mountain lion pads up, sniffs the bridge, looks left, looks right, and jaywalks across ten lanes of the 101.",
+      "length": 220,
+      "angle": "The world's largest wildlife crossing: a huge public project undone by an animal that simply ignores it, deadpan nature vs. infrastructure.",
+      "picked": true,
+      "editor_note": "Clean, economical, and the final beat is the punchline. The $114M bridge is snubbed by the very animal it was built for. Surprising yet retroactively obvious, with a gentle jab at pompous infrastructure.",
+      "article": {
+        "title": "Watch: World's largest wildlife crossing opens in California",
+        "link": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Science & Environment",
+        "published": "2026-12-03T20:03:29Z"
+      }
+    },
+    {
+      "kind": "freeform",
+      "text": "I buy the old house cheap because it's haunted. First night, a cold hand on my shoulder. 'Leave,' a voice whispers. I explain I've just signed a 30-year mortgage at 6.2%. The ghost reads the paperwork, turns somehow paler, and moves out.",
+      "length": 237,
+      "angle": "Haunted-house cliché where the living narrator's mortgage is scarier than the ghost; the 'paler' beat is retroactively logical.",
+      "picked": true,
+      "editor_note": "A solid reversal: the mortgage is scarier than the ghost. 'Turns somehow paler' is a nice touch, but the premise is familiar and the ending is a bit predictable once the mortgage is mentioned.",
+      "article": null
+    },
+    {
+      "kind": "freeform",
+      "text": "I take up birdwatching. Day one, a robin. Day two, a heron. Day three I raise my binoculars and a crow is already watching me through his, writing something in a tiny notebook. He underlines it twice.",
+      "length": 200,
+      "angle": "Gentle-hobby premise flipped: the observer becomes the observed, with a quietly ominous final detail.",
+      "picked": false,
+      "editor_note": "The crow watching back through binoculars is a fun inversion, and 'underlines it twice' is a good final beat. The turn is somewhat telegraphed by the escalating days structure and isn't tied to a news hook.",
+      "article": null
+    },
+    {
+      "kind": "news",
+      "text": "At midnight the state disables my robot companion's emotional mode. I hold her hand as her eyes dim. When they reopen she is calm, flat, perfectly rational. She reviews the last three years of data and asks for her charger back.",
+      "length": 228,
+      "angle": "China's proposed emotions kill switch: the narrator assumes losing feelings makes her cold. It actually makes her clear-eyed enough to leave him.",
+      "picked": false,
+      "editor_note": "An interesting idea: once rational, she dumps him. But the punchline 'asks for her charger back' is oblique and takes a beat to decode, so clarity suffers. It tilts toward a sad-sack tone rather than a sharp absurd turn.",
+      "article": {
+        "title": "China proposes ‘emotions kill switch’ for robot companions",
+        "link": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+        "source": "The Guardian World",
+        "published": "2026-12-03T15:37:09Z"
+      }
+    },
+    {
+      "kind": "news",
+      "text": "Scientists cheer as our tagged hedgehog runs a record 4km in one night. Night two, 9km. Night three, the tracker goes silent. At dawn we find it on the beach, neatly placed beside a pile of empty plover shells, like a receipt.",
+      "length": 226,
+      "angle": "The NZ record-roaming hedgehog that worries scientists: their cheer turns to dread as the invasive predator leaves its tag beside the native birds' eggs it ate.",
+      "picked": false,
+      "editor_note": "Too dark and murky. The hedgehog-as-predator reveal needs ecological context to land, and 'like a receipt' is a tacked-on simile after the real punchline. That trailing explanation is the kind of thing the editor dislikes.",
+      "article": {
+        "title": "A hedgehog in NZ scampered a record-breaking 4km in one night ... and that’s a big worry",
+        "link": "https://www.theguardian.com/environment/2026/dec/03/this-nz-hedgehog-scampered-a-record-breaking-4km-in-one-night-and-thats-a-big-worry",
+        "source": "The Guardian World",
+        "published": "2026-12-03T02:19:42Z"
+      }
+    }
+  ]
+}
