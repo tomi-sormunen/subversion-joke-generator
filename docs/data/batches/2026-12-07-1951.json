@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-07-1951",
+  "type": "scheduled",
+  "request": null,
+  "generated_at": "2026-12-07T19:51:44+00:00",
+  "model": "claude-opus-5-5",
+  "posts": [
+    {
+      "kind": "news",
+      "text": "I swap clothes with my mother during visiting hours and she walks out free. I sit on her bunk, ready to explain. At roll call the guard calls her name. I raise my hand to clear things up. He ticks the box. Twenty-nine years to go.",
+      "length": 230,
+      "angle": "Prison-escape clothes swap: the bureaucracy happily accepts the substitute, and the daughter quietly inherits the sentence.",
+      "picked": true,
+      "editor_note": "Bureaucratic indifference in the vein of the pension skeleton. The guard's tick is deadpan, retroactively logical, and the final beat lands hard.",
+      "article": {
+        "title": "Belgian murderer swaps clothes with daughter to escape prison",
+        "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "2026-12-07T17:08:23Z"
+      }
+    },
+    {
+      "kind": "news",
+      "text": "The Supreme Leader's warship fund is on the app now. Ten won gets you a sticker. A thousand, your name on the hull. My thumb slips onto the 'Admiral' tier. Two men are at the door before the confirmation screen loads. They're holding my hat.",
+      "length": 241,
+      "angle": "North Korea crowdfunding warships, treated like a Kickstarter where the top reward tier is involuntary conscription.",
+      "picked": true,
+      "editor_note": "Crowdfunding regime satire with a sharp twist: the 'Admiral' tier is literal conscription. It punches at the powerful. 'Holding my hat' needs a half-beat to decode.",
+      "article": {
+        "title": "North Korea calls on its citizens to crowdfund warship construction",
+        "link": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
+        "source": "The Guardian World",
+        "published": "2026-12-07T05:58:28Z"
+      }
+    },
+    {
+      "kind": "news",
+      "text": "I eject over Hormuz and bob in the water for hours. Finally a drone boat glides up and scans me. 'Friendly?' it asks. 'Yes,' I say, grateful. It reverses away at full speed. It's heard what we do to friendlies.",
+      "length": 210,
+      "angle": "Friendly-fire shootdown: the rescue drone knows that being 'friendly' is the dangerous thing here.",
+      "picked": false,
+      "editor_note": "The drone fleeing a 'friendly' is a smart literal flip on friendly fire, aimed at the military. The last line slightly over-explains the joke.",
+      "article": {
+        "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+        "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "2026-12-07T10:49:32Z"
+      }
+    },
+    {
+      "kind": "freeform",
+      "text": "I rub the lamp. Smoke pours out and a voice booms: 'Your wish is important to us. You are caller number four million.' Hold music plays for six centuries. I wish it would end. It ends. That was wish one.",
+      "length": 203,
+      "angle": "Genie as customer-service hotline; the escape from the queue costs you a wish, delivered as calmly as a terms-and-conditions clause.",
+      "picked": true,
+      "editor_note": "Customer-service genie is a solid bureaucratic gag, and the wasted-wish button works. The premise is familiar, and 'six centuries' feels arbitrary.",
+      "article": null
+    },
+    {
+      "kind": "freeform",
+      "text": "3am. The smoke alarm chirps. I take out the battery. It chirps. I tear it off the ceiling and throw it in the bin. It chirps. I sell the house and move to another city. First night, 3am, from the new ceiling: chirp.",
+      "length": 215,
+      "angle": "Universal domestic annoyance escalated into a quiet horror story about a smoke alarm that follows you.",
+      "picked": false,
+      "editor_note": "A well-worn smoke-alarm meme. The escalation is predictable and the final chirp is exactly what readers expect.",
+      "article": null
+    },
+    {
+      "kind": "news",
+      "text": "My seaplane roars low over Havana. Thousands of leaflets calling for revolution flutter down, followed by a payload of beef jerky. By sunset the old regime has fallen. The new government is made up entirely of stray dogs.",
+      "length": 221,
+      "angle": "The absurd jerky detail taken literally: the leaflets inspired no one, but the jerky won the revolution for the dogs.",
+      "picked": false,
+      "editor_note": "Random absurdity: a dog government from beef jerky reads like the disliked Australia/dragon-egg posts. No logical click.",
+      "article": {
+        "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+        "link": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+        "source": "The Guardian World",
+        "published": "2026-12-05T06:33:58Z"
+      }
+    }
+  ]
+}
