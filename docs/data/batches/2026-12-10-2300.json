@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-10-2300",
+  "type": "scheduled",
+  "request": null,
+  "generated_at": "2026-12-10T23:00:49+00:00",
+  "model": "claude-opus-5-5",
+  "posts": [
+    {
+      "kind": "news",
+      "text": "Midway through asking ChatGPT why my printer won't connect, it tells me to call an ambulance immediately. I feel fine, but I call. Paramedics burst in, check my pupils, then gently lift the printer onto a stretcher. It's been slurring for weeks.",
+      "length": 245,
+      "angle": "ChatGPT spots a stroke during a tech support chat, but the patient is the printer.",
+      "picked": true,
+      "editor_note": "Best surprise: the stroke diagnosis transfers to the printer, and 'slurring' retroactively explains the bad prints. Tight, and the punchline is the final word.",
+      "article": {
+        "title": "ChatGPT spots man is having stroke in chat about tech support",
+        "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "2026-12-10T16:09:02Z"
+      }
+    },
+    {
+      "kind": "news",
+      "text": "JP Morgan's glass pyramid opens on the Thames and I'm the first intern through the door. Gold everywhere. Hieroglyphs of quarterly earnings. At 5pm the doors seal and HR gently explains I'll be buried with the CEO to manage his portfolio in the afterlife.",
+      "length": 255,
+      "angle": "A bank building a literal pyramid HQ follows the pharaoh logic to its conclusion: interns entombed as servants.",
+      "picked": true,
+      "editor_note": "Pharaoh logic applied to corporate servitude. Punches up at banks. Escalates like the liked shrine and elevator posts, with a clean afterlife-portfolio button.",
+      "article": {
+        "title": "JP Morgan to build giant glass pyramid by Thames for London HQ",
+        "link": "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
+        "source": "The Guardian Business",
+        "published": "2026-12-10T15:50:52Z"
+      }
+    },
+    {
+      "kind": "news",
+      "text": "Day six of the tiger search. I ride the lead elephant through the jungle alongside hundreds of commandos. At dusk we do a headcount. It's one higher than this morning. Nobody says anything. Somewhere near the back, someone is purring.",
+      "length": 234,
+      "angle": "A huge search party with elephants hunts a loose tiger, which has quietly joined the search party.",
+      "picked": false,
+      "editor_note": "Deadpan, eerie and economical. The headcount beat is quietly brilliant and 'purring' lands softly but clearly. Slightly less punchy than the top two.",
+      "article": {
+        "title": "Elephants join search for Indian tiger on the loose for six days",
+        "link": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Science & Environment",
+        "published": "2026-12-10T09:53:36Z"
+      }
+    },
+    {
+      "kind": "freeform",
+      "text": "Our new house is haunted. Every night, chains rattle in the attic. Tonight I climb up with a candle and command the spirit to reveal itself. A pale Victorian woman rises from the dust and asks if anyone mentioned the boundary dispute with number 14.",
+      "length": 249,
+      "angle": "Gothic ghost confrontation undercut by the ghost being a fussy property-disclosure neighbour.",
+      "picked": true,
+      "editor_note": "A mundane-bureaucracy twist on the ghost, in the vein of the liked pension skeleton. Solid, but 'boundary dispute' is a little predictable as a punchline.",
+      "article": null
+    },
+    {
+      "kind": "news",
+      "text": "As Canada's first ever foreign spy, I memorise the target's face, routines, weaknesses. I cross the border at night, dressed in black. In Vermont, Gary opens his door and goes pale. He knows why I'm here. The snowblower. Since 2019.",
+      "length": 232,
+      "angle": "Canada's new spy service, freed from relying on US intel, turns out to be aimed at the US, but the target is a neighbour who borrowed a snowblower.",
+      "picked": false,
+      "editor_note": "Good deflation from spy thriller to petty neighbour grudge, and 'Since 2019' is a nice button. The setup runs long and the snowblower reveal takes a beat to click.",
+      "article": {
+        "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+        "link": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+        "source": "The Guardian World",
+        "published": "2026-12-10T20:12:34Z"
+      }
+    },
+    {
+      "kind": "freeform",
+      "text": "My barber asks how I'd like it. 'Surprise me,' I say, closing my eyes. When I open them, he's gone. So is the shop. I'm in a field in Portugal. A goat is wearing his apron. My hair looks fantastic.",
+      "length": 197,
+      "angle": "'Surprise me' taken cosmically literally, with a flat satisfied final beat.",
+      "picked": false,
+      "editor_note": "Random rather than retroactively logical, closer to the disliked dragon-egg absurdism. The goat and Portugal feel arbitrary and the payoff is soft.",
+      "article": null
+    }
+  ]
+}
