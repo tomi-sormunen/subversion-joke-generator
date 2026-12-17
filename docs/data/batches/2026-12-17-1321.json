@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-17-1321",
+  "type": "scheduled",
+  "request": null,
+  "generated_at": "2026-12-17T13:21:53+00:00",
+  "model": "claude-opus-5-5",
+  "posts": [
+    {
+      "kind": "news",
+      "text": "The mayor's conflict resolution course goes well. He learns active listening, open posture, 'I' statements. On the final day he faces the journalist, breathes deeply and says, calmly, 'I am going to kill you.' The instructor hands him a certificate.",
+      "length": 249,
+      "angle": "Mayor sent to conflict training after threatening a journalist; he masters the form perfectly and changes nothing about the content.",
+      "picked": true,
+      "editor_note": "Best of the batch. The calm 'I am going to kill you' is a perfect literal-minded use of the 'I' statement, and the certificate is a dry institutional kicker like the pension skeleton. It punches at a powerful official.",
+      "article": {
+        "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+        "link": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "2026-12-17T07:58:48Z"
+      }
+    },
+    {
+      "kind": "news",
+      "text": "I place a single pound coin on the Poundland boardroom table. 'All of it,' I say. The directors confer in whispers. Their own sign says everything's a pound. The lawyers confirm it. By Friday I own 600 stores, 10,000 staff and a warehouse of tinsel.",
+      "length": 249,
+      "angle": "Poundland sold to a little-known buyer; the store's own slogan taken literally as a takeover bid.",
+      "picked": true,
+      "editor_note": "A literal-minded loophole that recalls the liked goose-shares joke. It builds cleanly, and 'a warehouse of tinsel' is a nicely deflating final image. Slightly long in the middle.",
+      "article": {
+        "title": "Poundland sold to little-known Blackburn property investor, saving 10,000 jobs",
+        "link": "https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs",
+        "source": "The Guardian Business",
+        "published": "2026-12-17T12:47:10Z"
+      }
+    },
+    {
+      "kind": "news",
+      "text": "The cyber-attack hits. I'm prepared: three days of food, cash and toilet paper, exactly as the government advised. Screens go dark nationwide. I light a candle and relax. From the bathroom, the smart toilet locks itself and demands 0.4 bitcoin.",
+      "length": 244,
+      "angle": "NZ tells citizens to stockpile toilet paper for cyber-attacks; the prepper's stockpile is defeated by the one connected device he forgot.",
+      "picked": false,
+      "editor_note": "The smart toilet demanding bitcoin is an absurd yet logical payoff that undercuts the government-advised prep. Good final beat, though the tech-gone-wrong idea is a bit familiar.",
+      "article": {
+        "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+        "link": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+        "source": "The Guardian World",
+        "published": "2026-12-16T01:50:29Z"
+      }
+    },
+    {
+      "kind": "news",
+      "text": "After forty years in the Senate, McConnell's portrait is unveiled. The artist steps back proudly. McConnell studies it in silence for a long time. Then he announces it cannot be hung until the American people have had their say.",
+      "length": 228,
+      "angle": "McConnell's legacy of blocking things in an election year, applied to his own retirement portrait.",
+      "picked": false,
+      "editor_note": "Targets the powerful, and the Garland callback is clever. But it depends on the reader knowing the 2016 Supreme Court line, so a headline-skimmer may miss it.",
+      "article": {
+        "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+        "link": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "published": "2026-12-17T10:12:48Z"
+      }
+    },
+    {
+      "kind": "freeform",
+      "text": "The witch grants me true love, but warns it will cost me something precious. I agree. Next morning I wake beside the woman of my dreams. She is perfect. I just can't remember any of my passwords. Not one. Ever again.",
+      "length": 216,
+      "angle": "Fairy-tale magical bargain whose terrible price turns out to be modern and mundane.",
+      "picked": true,
+      "editor_note": "A serviceable monkey's-paw twist, but the cost is mild and expected. 'Not one. Ever again.' dilutes the punchline.",
+      "article": null
+    },
+    {
+      "kind": "freeform",
+      "text": "Our getaway driver is the best in the business. The alarm screams, we pile in with the bags and he floors it. Sirens fade behind us. Twenty minutes later he pulls over, turns around and says, 'That's £340. Surge pricing, because of the sirens.'",
+      "length": 244,
+      "angle": "Heist-movie getaway undercut by the driver being a rideshare driver with dynamic pricing.",
+      "picked": false,
+      "editor_note": "The getaway-driver-is-a-rideshare reveal is predictable, close to the disliked 'lawyer, already billing'. The surge-pricing tag over-explains.",
+      "article": null
+    }
+  ]
+}
