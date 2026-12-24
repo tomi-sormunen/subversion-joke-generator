@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-24-1402",
+  "type": "scheduled",
+  "request": null,
+  "generated_at": "2026-12-24T14:02:13+00:00",
+  "model": "claude-opus-5-5",
+  "posts": [
+    {
+      "kind": "news",
+      "text": "The AI cracks the last Cold War number station. Generals gather round the screen as sixty years of coded broadcasts decrypt. It's bingo. It has always been bingo. A man in Omsk has needed 47 since 1971.",
+      "length": 202,
+      "angle": "The 'uncrackable' spy broadcasts finally decoded, and the grand secret is aggressively mundane, with a tragic bingo player as the final beat.",
+      "picked": true,
+      "editor_note": "Best of the batch. The epic Cold War setup collapses into bingo, and 'a man in Omsk has needed 47 since 1971' is a specific, absurd final beat that is logical in hindsight. Echoes the liked goose-shares and skeleton-ticket jokes.",
+      "article": {
+        "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+        "source": "NPR News",
+        "published": "2026-12-24T10:00:00Z"
+      }
+    },
+    {
+      "kind": "news",
+      "text": "After 500 years, the beavers return to the valley. The estate staff line up to greet them. The eldest beaver unrolls a damp parchment and reads aloud. We are in breach of the 1526 lease. Arrears are payable in birch.",
+      "length": 216,
+      "angle": "Beavers returning after five centuries treated as absent landlords coming back to collect, with mock-medieval bureaucracy.",
+      "picked": true,
+      "editor_note": "Bureaucratic absurdity applied to nature, the editor's sweet spot. Beavers serving a 500-year-old lease is surprising, and 'arrears payable in birch' is a tight, literal-minded closer. Punches at the landed estate.",
+      "article": {
+        "title": "Beavers return to valley after 500-year absence",
+        "link": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Science & Environment",
+        "published": "2026-12-24T06:17:34Z"
+      }
+    },
+    {
+      "kind": "freeform",
+      "text": "I buy the haunted house cheap. The first night, a ghost drifts through the wall and moans. I stand my ground and order him out. He produces a tenancy agreement. Rent-controlled since 1887. He hands me four shillings and goes back into the wall.",
+      "length": 244,
+      "angle": "Brave homeowner vs ghost, undercut by housing law: the spirit is a protected sitting tenant.",
+      "picked": true,
+      "editor_note": "Solid bureaucratic twist in the same vein as the pension joke, and 'four shillings' is a nice detail. Ghost-as-tenant is a more familiar premise, though, so the surprise is softer than in the top two.",
+      "article": null
+    },
+    {
+      "kind": "freeform",
+      "text": "Thirty years a detective. I gather the suspects in the drawing room, light my pipe, and name the killer. Gasps. The butler weeps and confesses. Then the house lights come up and an usher asks me, again, to get off the stage.",
+      "length": 224,
+      "angle": "Classic whodunit reveal turns out to be a man repeatedly invading a theatre production, with 'again' doing the work.",
+      "picked": false,
+      "editor_note": "Punches at the pompous narrator, and 'again' adds a good extra sting. But the 'it was all a play/stage' reveal is guessable midway, so it is less surprising than the sword joke it resembles.",
+      "article": null
+    },
+    {
+      "kind": "news",
+      "text": "I take my son outside to see the stars for the first time. We lie on the grass and look up. A million tiny lights look back. One of them asks if we'd like to upgrade to Premium.",
+      "length": 177,
+      "angle": "Near-future consequence of a million orbital AI data centers: the night sky becomes a subscription service.",
+      "picked": false,
+      "editor_note": "Clear and topical, aimed at the powerful. But 'upgrade to Premium' is the expected satirical beat for a SpaceX story, so it lacks the strange specificity the editor rewards.",
+      "article": {
+        "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+        "source": "NPR News",
+        "published": "2026-12-24T10:01:00Z"
+      }
+    },
+    {
+      "kind": "news",
+      "text": "I buy a bag of carrots for 1p. At home, I open it. Inside, folded neatly, is a handwritten invoice from a farmer in Lincolnshire for £3.80, and his wedding ring.",
+      "length": 161,
+      "angle": "The festive 1p veg sale's real cost lands in the shopper's lap, with the joke aimed at the supermarket squeezing farmers.",
+      "picked": false,
+      "editor_note": "Dark, but the wedding ring implies the ruined farmer's marriage or life is collapsing, so the joke punches at the victim. The ending is also a bit muddy on a quick read.",
+      "article": {
+        "title": "Festive 1p supermarket veg sale causes farmer fury",
+        "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Science & Environment",
+        "published": "2026-12-22T15:02:11Z"
+      }
+    }
+  ]
+}
